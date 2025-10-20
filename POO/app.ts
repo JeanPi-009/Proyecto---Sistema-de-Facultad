@@ -1,0 +1,20 @@
+import { Empleado } from "./empleado.js";
+import{ Persona } from "./persona.js";
+import { PersonaServicio } from "./personaservicio.js";
+import { Estudiante } from "./estudiante.js";
+import { Profesor } from "./profesor.js";
+const persona = new Persona("JeanPi", "Castro", "1351103591", "Soltero");
+persona.cambiarEstadoCivil("soltero");
+const empleado = new Empleado("JeanPi", "Castro", "1351103591", "Soltero", 2020, 4454);
+empleado.despacho(7777);
+const estudiante = new Estudiante("JeanPi", "Castro", "1351103591", "Soltero","tercero","tres");
+estudiante.nuevaMatricula("Octavo")
+const personaservicio = new PersonaServicio("JeanPi", "Castro", "1351103591", "Soltero", 2020, 4454,"cuatro");
+personaservicio.trasladoSeccion("cinco");
+const profesor = new Profesor("JeanPi", "Castro", "1351103591", "Soltero", 2020, 4454,"fisica");
+profesor.cambioCurso("quimica");
+console.log(persona);
+console.log(empleado);
+console.log(estudiante);
+console.log(personaservicio);
+console.log(profesor);
